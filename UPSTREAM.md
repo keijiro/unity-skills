@@ -6,7 +6,7 @@ upstream and the next sync will pick it up.
 
 - Upstream: `Unity-Technologies/skills`
 - Ref: `main`
-- Commit: `3e285ba9f31edd296d1da992d5d7cf1aa2f3ab7b`
+- Commit: `47e4261e2476dd0302679ad823042b1bc550879e`
 
 The only transformation is the skill name: a skill whose name does not already
 contain `unity` gets a `unity-` prefix, in its folder name, in its `name:`
@@ -35,6 +35,7 @@ every run even when upstream has not moved. Use `git log` for that.
 | `initialize-ai-navigation` | `unity-initialize-ai-navigation` |
 | `instrument-game-telemetry` | `unity-instrument-game-telemetry` |
 | `levelplay-unity-integration` | `levelplay-unity-integration` | *(unchanged)*
+| `light-scene` | `unity-light-scene` |
 | `localize-unity-project` | `localize-unity-project` | *(unchanged)*
 | `manage-cloud-build` | `unity-manage-cloud-build` |
 | `manage-sprite-atlas` | `unity-manage-sprite-atlas` |
@@ -49,6 +50,7 @@ every run even when upstream has not moved. Use `git log` for that.
 | `shader-graph-create-custom-node` | `unity-shader-graph-create-custom-node` |
 | `sprite-editor` | `unity-sprite-editor` |
 | `sprite-segment-3x3grid` | `unity-sprite-segment-3x3grid` |
+| `transform-cli` | `unity-transform-cli` |
 | `unity-cli` | `unity-cli` | *(unchanged)*
 | `unity-package-management` | `unity-package-management` | *(unchanged)*
 | `unity-pipeline` | `unity-pipeline` | *(unchanged)*

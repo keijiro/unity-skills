@@ -42,6 +42,7 @@ Works with Claude Code, GitHub Copilot, Cursor, Cline and
 | `unity-import-and-optimize-cad-models` | Imports and optimizes CAD models and point clouds with Asset Transformer Toolkit (Pixyz). |
 | `unity-initialize-ai-navigation` | Sets up and configures Unity AI Navigation, including NavMesh surfaces, agents, obstacles, and links. |
 | `unity-instrument-game-telemetry` | Adds telemetry events to a Unity game with the Insights Events package, covering retention, level difficulty and economy balance. |
+| `unity-light-scene` | Sets up, repairs and restyles the lighting of a Unity scene, from the first lights and bake to a new mood or lighting that changes over time. |
 | `unity-manage-cloud-build` | Sets up Unity Build Automation build targets and diagnoses failed cloud builds. |
 | `unity-manage-sprite-atlas` | Manages SpriteAtlas assets through a prebuild pipeline, covering master and variant atlases, packing settings, and platform overrides. |
 | `unity-migrate-birp-to-urp` | Plans, executes, and troubleshoots migration from the Built-in Render Pipeline to URP. |
@@ -56,6 +57,7 @@ Works with Claude Code, GitHub Copilot, Cursor, Cline and
 | `unity-shader-graph-create-custom-node` | Generates custom Shader Graph nodes from HLSL code by reflection. |
 | `unity-sprite-editor` | Edits sprite rectangles, names, borders, pivots, outlines, and slicing in a texture's import data by generating C# Editor scripts. |
 | `unity-sprite-segment-3x3grid` | Segments a Sprite texture into a 3x3 grid and outputs a pattern of cells matching the center cell's color. |
+| `unity-transform-cli` | Drives the Asset Transformer SDK (Pixyz) with Transform CLI, outside the Unity Editor. |
 | `unity-urp-postprocessing` | Sets up, configures, and debugs URP post-processing with the Volume framework. |
 | `unity-validate-urp-render-graph-renderer-feature` | Reviews a Unity 6 URP ScriptableRendererFeature that uses the Render Graph API, checking resource wiring, material binding, execution structure, and best practices. |
 <!-- END SKILLS -->
