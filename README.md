@@ -26,6 +26,7 @@ Works with Claude Code, GitHub Copilot, Cursor, Cline and
 | `levelplay-unity-integration` | Integrates LevelPlay mediation into a Unity game and proposes where ads belong. |
 | `localize-unity-project` | Sets up Unity Localization, including locales, String and Asset Tables, and CJK fonts. |
 | `new-unity-project` | Guides creating a new Unity project, from concept, platforms, and monetization to source control and packages. |
+| `unity-analyze-profiler-captures` | Investigates why a Unity game or Editor is slow from Profiler captures: finds hitching frames and traces the CPU or GPU hot path to the code. |
 | `unity-build-gtk` | Builds graph tools with Unity Graph Toolkit (GTK) on 6.6+, state machines on 6.7+, and importers for runtime assets. |
 | `unity-build-live-game` | Builds and operates a live game backend on Unity Gaming Services. |
 | `unity-build-multiplayer-game` | Builds Unity online multiplayer, from matchmaking to gameplay sync. |
@@ -36,6 +37,7 @@ Works with Claude Code, GitHub Copilot, Cursor, Cline and
 | `unity-create-tile-palette-or-rule-tiles` | Creates a 2D tile palette from sprites or textures, or makes tiles change based on their neighbours. |
 | `unity-create-ui` | Creates, edits, and explains Unity game and editor UI in UI Toolkit, uGUI, or IMGUI, matching the framework the project already uses. |
 | `unity-create-xr` | Sets up a Unity project for XR. Use when user asks for XR, OpenXR, Quest graphics or XR rig. |
+| `unity-edit-terrain` | Edits Unity terrain: sculpts heights, paints layers, places trees and grass, cuts holes and changes settings. |
 | `unity-fix-3d-physics-collisions` | Diagnoses and fixes 3D PhysX collision, trigger, and raycast problems. |
 | `unity-generate-editor-search-query` | Generates Unity Search queries and opens the Search window to find assets or scene objects. |
 | `unity-implement-in-app-purchases` | Implements, configures, and debugs Unity In-App Purchases, including subscriptions, receipt validation, and direct-to-customer payments via Stripe or Coda. |
@@ -43,14 +45,14 @@ Works with Claude Code, GitHub Copilot, Cursor, Cline and
 | `unity-initialize-ai-navigation` | Sets up and configures Unity AI Navigation, including NavMesh surfaces, agents, obstacles, and links. |
 | `unity-instrument-game-telemetry` | Adds telemetry events to a Unity game with the Insights Events package, covering retention, level difficulty and economy balance. |
 | `unity-light-scene` | Sets up, repairs and restyles the lighting of a Unity scene, from the first lights and bake to a new mood or lighting that changes over time. |
-| `unity-manage-cloud-build` | Sets up Unity Build Automation build targets and diagnoses failed cloud builds. |
+| `unity-manage-cloud-build` | Sets up Unity Build Automation build targets and diagnoses failed or slow cloud builds. |
 | `unity-manage-sprite-atlas` | Manages SpriteAtlas assets through a prebuild pipeline, covering master and variant atlases, packing settings, and platform overrides. |
 | `unity-migrate-birp-to-urp` | Plans, executes, and troubleshoots migration from the Built-in Render Pipeline to URP. |
 | `unity-optimize-audio` | Optimizes audio memory, CPU cost, and playback quality through import settings and mixer configuration. |
 | `unity-optimize-text-mesh-pro` | Optimizes TextMeshPro rendering, memory, and font setup, including font asset stacks, fallback atlases, SDF quality, and worldspace text. |
 | `unity-optimize-web` | Optimizes Unity WebGL and WebGPU builds for smaller downloads, faster loading, and smoother browser performance. |
 | `unity-package-management` | Adds, removes, upgrades, and finds Unity (UPM) packages from outside the Editor. |
-| `unity-pipeline` | Controls a Unity Editor or dev Player through the com.unity.pipeline package to compile, run tests, evaluate C#, method-reload code, enter Play Mode and capture screensh… |
+| `unity-pipeline` | Drives a running Unity Editor or dev Player to compile, run tests, run C#, method-reload code, enter Play Mode and capture screenshots. |
 | `unity-project-auditor-fixes` | Runs a Project Auditor scan on a Unity project and fixes the reported issues in small, reviewable batches. |
 | `unity-route-audio-to-mixer-groups` | Routes Audio Sources into existing Audio Mixer Groups, classifying each source by what it plays. |
 | `unity-setup-vivox-voice-chat` | Adds and configures in-game voice and text chat with Unity Vivox. |

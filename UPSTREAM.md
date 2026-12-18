@@ -6,7 +6,7 @@ upstream and the next sync will pick it up.
 
 - Upstream: `Unity-Technologies/skills`
 - Ref: `main`
-- Commit: `47a7723ca7f8d4e8fccd26eeb9bb98ab29716ae3`
+- Commit: `cff9fb23159638065805a5f9b96dc89674ad5536`
 
 The only transformation is the skill name: a skill whose name does not already
 contain `unity` gets a `unity-` prefix, in its folder name, in its `name:`
@@ -19,6 +19,7 @@ every run even when upstream has not moved. Use `git log` for that.
 
 | Upstream | This repository |
 |---|---|
+| `analyze-profiler-captures` | `unity-analyze-profiler-captures` |
 | `build-gtk` | `unity-build-gtk` |
 | `build-live-game` | `unity-build-live-game` |
 | `build-multiplayer-game` | `unity-build-multiplayer-game` |
@@ -28,6 +29,7 @@ every run even when upstream has not moved. Use `git log` for that.
 | `create-tile-palette-or-rule-tiles` | `unity-create-tile-palette-or-rule-tiles` |
 | `create-ui` | `unity-create-ui` |
 | `create-xr` | `unity-create-xr` |
+| `edit-terrain` | `unity-edit-terrain` |
 | `fix-3d-physics-collisions` | `unity-fix-3d-physics-collisions` |
 | `generate-editor-search-query` | `unity-generate-editor-search-query` |
 | `implement-in-app-purchases` | `unity-implement-in-app-purchases` |
