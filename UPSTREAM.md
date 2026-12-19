@@ -6,7 +6,7 @@ upstream and the next sync will pick it up.
 
 - Upstream: `Unity-Technologies/skills`
 - Ref: `main`
-- Commit: `cff9fb23159638065805a5f9b96dc89674ad5536`
+- Commit: `e1193de643289528359b5a59369f51e9ec9e2db5`
 
 The only transformation is the skill name: a skill whose name does not already
 contain `unity` gets a `unity-` prefix, in its folder name, in its `name:`
